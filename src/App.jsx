@@ -46,7 +46,7 @@ import {
 import heroImage from './assets/home/hero-glass.jpg'
 import awsManagedServiceBadge from './assets/home/aws-managed-service.png'
 import googleCloudSymbol from './assets/home/google-cloud-symbol-2026.svg'
-import regeWordmark from './assets/home/rege-wordmark.png'
+import regeWordmark from './assets/home/rege-cloud-logo.png'
 import microsoftSolutionsBadge from './assets/home/microsoft-solutions-lockup.png'
 import { CoverImage } from './media'
 
@@ -109,7 +109,7 @@ function RevealObserver() {
 
 function Brand({ inverse = false }) {
   return (
-    <Link className={`brand ${inverse ? 'brand--inverse' : ''}`} to="/" aria-label="Rege home">
+    <Link className={`brand ${inverse ? 'brand--inverse' : ''}`} to="/" aria-label="Rege Cloud home">
       <img src={regeWordmark} alt="" />
     </Link>
   )
@@ -323,7 +323,7 @@ function MobileMenu({ open, close }) {
       </nav>
       <div className="mobile-menu-bottom">
         <p>Tokyo · Singapore · Shanghai<br />Hong Kong · Dubai</p>
-        <Link to="/contact">sales@sieger-global.com</Link>
+        <Link to="/contact">sales@rege-cloud.com</Link>
       </div>
     </div>
   )
@@ -1296,7 +1296,7 @@ function Careers() {
         <div data-reveal><Kicker>01 / ABOUT US</Kicker><h2>Clear thinking.<br />Serious technology.<br />Shared progress.</h2></div>
         <div data-reveal>
           <p>Rege Tech is an official cloud partner of Google Cloud, AWS, and Microsoft Azure, collaborating closely with industry leaders like MongoDB, Alibaba Cloud, Tencent Cloud, and BytePlus. Deeply rooted in cloud services for years, our team provides enterprises with high-quality, cost-effective multi-cloud solutions. We have helped over a hundred companies achieve digital transformation, expand into overseas markets, and boost operational efficiency.</p>
-          <a className="career-about-link" href="https://www.sieger-global.com" target="_blank" rel="noreferrer">Learn more <ArrowUpRight /></a>
+          <Link className="career-about-link" to="/about">Learn more <ArrowUpRight /></Link>
         </div>
       </section>
       <section className="career-list">
@@ -1319,7 +1319,7 @@ function Careers() {
             </div>
             <footer>
               <div><span>04 / How to apply</span><p>Send your résumé to</p></div>
-              <a href={`mailto:hr@sieger-global.com?subject=${encodeURIComponent(`Application — ${job.titleEn}`)}`}>hr@sieger-global.com <ArrowUpRight /></a>
+              <a href={`mailto:sales@rege-cloud.com?subject=${encodeURIComponent(`Application — ${job.titleEn}`)}`}>sales@rege-cloud.com <ArrowUpRight /></a>
             </footer>
           </article>
         ))}
@@ -1468,7 +1468,7 @@ const legalContent = {
       ['Information we collect', 'We may collect contact details, business information and the content of enquiries that you voluntarily submit through this website. Basic technical and usage data may also be collected to keep the site secure and improve its performance.'],
       ['How we use information', 'Information is used to respond to enquiries, deliver requested services, maintain business relationships, improve our website and meet legal or security obligations.'],
       ['Sharing and retention', 'We do not sell personal information. Data may be shared with trusted service providers where necessary to operate our business, subject to appropriate safeguards, and retained only for as long as needed.'],
-      ['Your choices', 'You may request access, correction or deletion of personal information, or withdraw marketing consent, by contacting sales@sieger-global.com.'],
+      ['Your choices', 'You may request access, correction or deletion of personal information, or withdraw marketing consent, by contacting sales@rege-cloud.com.'],
     ],
   },
   accessibility: {
@@ -1479,7 +1479,7 @@ const legalContent = {
       ['Our commitment', 'Rege is committed to making this website usable by as many people as possible, including people who use assistive technologies.'],
       ['What we support', 'The site is designed with semantic structure, keyboard navigation, visible focus states, text alternatives, responsive layouts and consideration for reduced motion.'],
       ['Ongoing improvement', 'Accessibility is an ongoing practice. We review new content and interface changes and work to address barriers as they are identified.'],
-      ['Feedback', 'If you encounter an accessibility issue or need information in another format, email sales@sieger-global.com and tell us the page and assistance you need.'],
+      ['Feedback', 'If you encounter an accessibility issue or need information in another format, email sales@rege-cloud.com and tell us the page and assistance you need.'],
     ],
   },
 }

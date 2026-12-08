@@ -347,7 +347,7 @@ const entries = [
   ['Rege is committed to making this website usable by as many people as possible, including people who use assistive technologies.', 'Rege 致力于让尽可能多的人都能使用本网站，包括使用辅助技术的人士。', 'Regeは、支援技術を利用する方を含め、できるだけ多くの方が本サイトを利用できるよう努めます。'],
   ['The site is designed with semantic structure, keyboard navigation, visible focus states, text alternatives, responsive layouts and consideration for reduced motion.', '本网站采用语义化结构、键盘导航、清晰焦点状态、文本替代、响应式布局，并兼顾减少动态效果的需求。', '意味のある構造、キーボード操作、明確なフォーカス、代替テキスト、レスポンシブ設計、動きの軽減に配慮しています。'],
   ['Accessibility is an ongoing practice. We review new content and interface changes and work to address barriers as they are identified.', '无障碍是一项持续工作。我们会审查新内容与界面变化，并不断解决发现的问题。', 'アクセシビリティは継続的な取り組みです。新しい内容や変更を確認し、障壁の解消に努めます。'],
-  ['If you encounter an accessibility issue or need information in another format, email sales@sieger-global.com and tell us the page and assistance you need.', '如遇到无障碍问题或需要其他格式的信息，请邮件联系 sales@sieger-global.com，并说明相关页面与所需帮助。', '問題や別形式の情報が必要な場合は、sales@sieger-global.comまで対象ページと必要な支援をご連絡ください。'],
+  ['If you encounter an accessibility issue or need information in another format, email sales@rege-cloud.com and tell us the page and assistance you need.', '如遇到无障碍问题或需要其他格式的信息，请邮件联系 sales@rege-cloud.com，并说明相关页面与所需帮助。', '問題や別形式の情報が必要な場合は、sales@rege-cloud.comまで対象ページと必要な支援をご連絡ください。'],
 
   ['Make Microsoft cloud work as one connected system.', '让 Microsoft 云成为一个紧密连接的整体。', 'Microsoftクラウドを、ひとつにつながるシステムへ。'],
   ['Plan, migrate and manage Azure estates that integrate cleanly with Microsoft applications, identity and hybrid infrastructure.', '规划、迁移并管理 Azure 环境，使其与 Microsoft 应用、身份系统及混合基础设施无缝协同。', 'Microsoftアプリ、ID、ハイブリッド基盤と連携するAzure環境を設計・移行・運用します。'],
@@ -474,7 +474,7 @@ const entries = [
   ['We may collect contact details, business information and the content of enquiries that you voluntarily submit through this website. Basic technical and usage data may also be collected to keep the site secure and improve its performance.', '我们可能收集你通过本网站自愿提交的联系方式、业务信息与咨询内容。为保障网站安全并改善性能，我们也可能收集基本技术与使用数据。', '本サイトから任意で送信された連絡先、事業情報、お問い合わせ内容を収集する場合があります。安全性と性能改善のため、基本的な技術・利用データも収集する場合があります。'],
   ['Information is used to respond to enquiries, deliver requested services, maintain business relationships, improve our website and meet legal or security obligations.', '信息用于回复咨询、交付所请求的服务、维护商业关系、改进网站，以及履行法律或安全义务。', 'お問い合わせへの回答、ご依頼のサービス提供、取引関係の維持、サイト改善、法的・安全上の義務履行に情報を利用します。'],
   ['We do not sell personal information. Data may be shared with trusted service providers where necessary to operate our business, subject to appropriate safeguards, and retained only for as long as needed.', '我们不会出售个人信息。在适当保障措施下，为业务运营所必需，数据可能与可信服务提供商共享，且仅在必要期限内保留。', '個人情報を販売することはありません。適切な保護策のもと、事業運営に必要な場合に信頼できる事業者と共有し、必要な期間のみ保持します。'],
-  ['You may request access, correction or deletion of personal information, or withdraw marketing consent, by contacting sales@sieger-global.com.', '你可通过 sales@sieger-global.com 联系我们，请求访问、更正或删除个人信息，或撤回营销同意。', 'sales@sieger-global.comへご連絡いただくことで、個人情報の開示、訂正、削除、マーケティング同意の撤回を請求できます。'],
+  ['You may request access, correction or deletion of personal information, or withdraw marketing consent, by contacting sales@rege-cloud.com.', '你可通过 sales@rege-cloud.com 联系我们，请求访问、更正或删除个人信息，或撤回营销同意。', 'sales@rege-cloud.comへご連絡いただくことで、個人情報の開示、訂正、削除、マーケティング同意の撤回を請求できます。'],
 
   ['Insight', '洞察', 'インサイト'],
   ['Event', '活动', 'イベント'],
@@ -777,9 +777,9 @@ const brandNames = [
   'IDC',
   'TCP Proxy Network Load Balancer',
   'WAF',
-  'hr@sieger-global.com',
+  'sales@rege-cloud.com',
   'name@company.com',
-  'sales@sieger-global.com',
+  'sales@rege-cloud.com',
   'taro@company.com',
   'X / @Siegercloud',
 ]
@@ -795,10 +795,10 @@ const dictionaries = {
 export const japanWebsiteUrl = 'https://sieger-jp.com/'
 
 export const languageOptions = [
+  { code: 'ar', short: 'ع', label: 'العربية', lang: 'ar' },
   { code: 'zh', short: '简', label: '简体中文', lang: 'zh-CN' },
   { code: 'zh-Hant', short: '繁', label: '繁體中文', lang: 'zh-TW' },
   { code: 'en', short: 'EN', label: 'English', lang: 'en' },
-  { code: 'ar', short: 'ع', label: 'العربية', lang: 'ar' },
 ]
 
 const nativeEntries = [
@@ -852,7 +852,7 @@ const nativeDictionaries = {
   ar: Object.fromEntries(nativeEntries.map(([source, , , , ar]) => [source, ar])),
 }
 
-let activeLanguage = 'zh'
+let activeLanguage = 'ar'
 
 export function translateNow(source, language = activeLanguage) {
   if (typeof source !== 'string') return source
@@ -879,12 +879,12 @@ const LanguageContext = createContext(null)
 
 export function LanguageProvider({ children }) {
   const [language, setLanguageState] = useState(() => {
-    const stored = localStorage.getItem('sieger-language')
-    return languageOptions.some(({ code }) => code === stored) ? stored : 'zh'
+    const stored = localStorage.getItem('rege-language')
+    return languageOptions.some(({ code }) => code === stored) ? stored : 'ar'
   })
 
   const setLanguage = (nextLanguage) => {
-    localStorage.setItem('sieger-language', nextLanguage)
+    localStorage.setItem('rege-language', nextLanguage)
     setLanguageState(nextLanguage)
   }
 
@@ -892,12 +892,12 @@ export function LanguageProvider({ children }) {
 
   useLayoutEffect(() => {
     if (language === 'ja') {
-      localStorage.removeItem('sieger-language')
+      localStorage.removeItem('rege-language')
       window.location.replace(japanWebsiteUrl)
       return
     }
     const activeOption = languageOptions.find(({ code }) => code === language)
-    document.documentElement.lang = activeOption?.lang || 'zh-CN'
+    document.documentElement.lang = activeOption?.lang || 'ar'
     document.documentElement.dir = language === 'ar' ? 'rtl' : 'ltr'
     const titles = {
       zh: 'Rege — 让云端更清晰',

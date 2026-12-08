@@ -167,7 +167,7 @@ p {
 }
 
 .brand img {
-  width: 112px;
+  width: 150px;
   height: auto;
 }
 
@@ -3174,7 +3174,7 @@ html[dir='rtl'] .hero h1 span:last-child { padding-right: 9%; padding-left: 0; }
   body { font-size: var(--fs-body-sm); }
   .site-header { height:58px; }
   .header-inner { width:calc(100% - 34px); }
-  .brand img { width:96px; }
+  .brand img { width:124px; }
   .language-select { margin-right: 0; }
   .language-select-trigger { width:62px; height:34px; padding: 0 8px; grid-template-columns:15px 1fr 11px; gap: 5px; }
   .language-current-long { display:none; }

@@ -72,10 +72,10 @@ export default async function handler(request, response) {
     if (mailProvider()) {
       try {
         await sendMail({
-          to: process.env.CONTACT_TO_EMAIL || 'sales@sieger-global.com',
-          from: process.env.CONTACT_FROM_EMAIL || 'Rege Website <noreply@sieger-global.com>',
+          to: process.env.CONTACT_TO_EMAIL || 'sales@rege-cloud.com',
+          from: process.env.CONTACT_FROM_EMAIL || 'Rege Website <noreply@rege-cloud.com>',
           replyTo: enquiry.email,
-          ...buildEnquiryEmail(enquiry, { submittedAt, page: request.headers.referer || 'https://www.sieger-global.com/contact' }),
+          ...buildEnquiryEmail(enquiry, { submittedAt, page: request.headers.referer || 'https://sieger-website-lite.vercel.app/contact' }),
         })
         delivered = true
       } catch (error) {
@@ -84,7 +84,7 @@ export default async function handler(request, response) {
     }
     if (stored) await sql`update public.contact_submissions set email_status = ${delivered ? 'sent' : 'failed'} where id = ${id}`
     // The enquiry is safe as long as it reached either the inbox or the database.
-    if (!delivered && !stored) throw new ApiError(503, 'We could not send your enquiry. Please email sales@sieger-global.com directly.', 'CONTACT_UNAVAILABLE')
+    if (!delivered && !stored) throw new ApiError(503, 'We could not send your enquiry. Please email sales@rege-cloud.com directly.', 'CONTACT_UNAVAILABLE')
     return sendJson(response, 200, { ok: true })
   } catch (error) {
     return sendApiError(response, error)

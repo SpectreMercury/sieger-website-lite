@@ -132,7 +132,7 @@ export const defaultSiteContent = {
     titleSecond: 'next move',
     emphasis: 'clear.',
     description: 'Tell us where you are today and what you want to change. A cloud specialist will get back to you.',
-    email: 'sales@sieger-global.com',
+    email: 'sales@rege-cloud.com',
   },
   closingCta: {
     kicker: 'YOUR NEXT MOVE',
@@ -144,7 +144,7 @@ export const defaultSiteContent = {
   },
   footer: {
     tagline: 'Cloud technology,\nmade remarkably clear.',
-    copyright: '© 2026 Rege PTE. LTD.',
+    copyright: '© 2026 Rege Cloud Technology L.L.C.',
     locations: 'Hong Kong · Shanghai · Tokyo · Singapore · Dubai',
   },
 }

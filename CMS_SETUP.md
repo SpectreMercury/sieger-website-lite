@@ -1,7 +1,7 @@
 # Rege Content Studio
 
 后台地址：`/admin`。数据库为 GCP Cloud SQL PostgreSQL（2026-11-28 从 Neon 迁入），图片存放在 Google Cloud Storage。
-管理员邮箱：`sales@sieger-global.com`。密码只保存在私密环境配置，不进入代码仓库。
+管理员邮箱：`sales@rege-cloud.com`。密码只保存在私密环境配置，不进入代码仓库。
 
 ## 配置
 

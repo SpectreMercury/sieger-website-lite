@@ -54,7 +54,7 @@ test('valid enquiry is mailed to sales with reply-to set to the visitor', withEn
   const result = await call(valid)
   assert.equal(result.status, 200)
   assert.equal(sent.url, 'https://api.resend.com/emails')
-  assert.deepEqual(sent.body.to, ['sales@sieger-global.com'])
+  assert.deepEqual(sent.body.to, ['sales@rege-cloud.com'])
   assert.equal(sent.body.reply_to, 'taro@example.com')
 }))
 
