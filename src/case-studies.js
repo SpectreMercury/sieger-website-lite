@@ -11,8 +11,8 @@ export const caseStudies = [
     about: 'Roglobal is a global game research, development, and distribution company headquartered in Shanghai. Focused on MMORPG and MMOACT titles, the company creates high-quality entertainment for players worldwide. Its hit game “Ragnarok Online: Love at First Sight” reached 10 million pre-orders and topped bestseller charts in five Southeast Asian countries on launch day.',
     challenge: 'To build on that success, Roglobal planned to launch “Ragnarok Online: Love at First Sight” in the competitive North and South American markets. The expansion required a highly reliable and scalable global infrastructure that could deliver a seamless, low-latency experience to a large new player base, manage resources efficiently, and provide advanced analytics for understanding player behavior.',
     solution: [
-      'Roglobal partnered with Sieger to build its game infrastructure on Google Cloud. Compute Engine hosts the game servers, Cloud SQL manages persistent player and inventory data, and Memorystore for Redis keeps frequently accessed data fast and responsive.',
-      'Cloud Armor protects the platform from DDoS attacks, while Application Load Balancers and TCP Proxy Network Load Balancers manage traffic for high availability and low latency during peak gaming hours. Sieger also provided network design, BigQuery analytics, and comprehensive testing to support a robust global launch.',
+      'Roglobal partnered with Rege to build its game infrastructure on Google Cloud. Compute Engine hosts the game servers, Cloud SQL manages persistent player and inventory data, and Memorystore for Redis keeps frequently accessed data fast and responsive.',
+      'Cloud Armor protects the platform from DDoS attacks, while Application Load Balancers and TCP Proxy Network Load Balancers manage traffic for high availability and low latency during peak gaming hours. Rege also provided network design, BigQuery analytics, and comprehensive testing to support a robust global launch.',
     ],
     results: [
       ['Global scalability', 'Supports a large, geographically distributed player base without compromising reliability.'],

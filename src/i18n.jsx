@@ -9,7 +9,7 @@ import { careerJobs } from './content'
 import { caseTranslationEntries } from './case-translations'
 
 const entries = [
-  ['Sieger helps enterprises build, deploy, and manage AI agents for customer service, knowledge search, and workflow automation. With 202AI, teams bring agents into everyday work with centralized access control and governance.', 'Sieger 帮助企业构建、部署和管理 AI 智能体，应用于客户服务、知识检索与工作流自动化。通过 202AI，团队可将智能体融入日常工作，并统一管理访问权限与运行治理。', 'Siegerは、カスタマーサービス、ナレッジ検索、業務自動化のためのAIエージェントの構築・導入・管理を支援します。202AIにより、アクセス制御とガバナンスを一元化しながら、エージェントを日々の業務に活用できます。'],
+  ['Rege helps enterprises build, deploy, and manage AI agents for customer service, knowledge search, and workflow automation. With 202AI, teams bring agents into everyday work with centralized access control and governance.', 'Rege 帮助企业构建、部署和管理 AI 智能体，应用于客户服务、知识检索与工作流自动化。通过 202AI，团队可将智能体融入日常工作，并统一管理访问权限与运行治理。', 'Regeは、カスタマーサービス、ナレッジ検索、業務自動化のためのAIエージェントの構築・導入・管理を支援します。202AIにより、アクセス制御とガバナンスを一元化しながら、エージェントを日々の業務に活用できます。'],
   ["Visit the 202AI website", "访问 202AI 官网", "202AI公式サイトへ"],
   ["Visit customer website", "访问客户官网", "お客様の公式サイトへ"],
   ["AI & Cloud Computing", "人工智能（AI）与云计算", "AIとクラウドコンピューティング"],
@@ -64,9 +64,9 @@ const entries = [
   ['ONE PARTNER, EVERY CLOUD', '一个伙伴，连接所有云', 'あらゆるクラウドを、ひとつのパートナーで'],
   ['Complex technology.', '复杂的技术，', '複雑な技術に、'],
   ['A remarkably clear path forward.', '一条格外清晰的前进路径。', '驚くほど明快な道筋を。'],
-  ['Sieger integrates leading cloud platforms, AI models and data technologies into systems built for measurable business outcomes. From architecture and migration to secure daily operations, one certified team owns the path from idea to production.', 'Sieger 将领先的云平台、AI 模型与数据技术整合为可衡量业务成果的系统。从架构与迁移到安全的日常运营，由同一支认证团队负责从构想到生产的完整路径。', 'Siegerは主要クラウド、AIモデル、データ技術を統合し、測定可能な事業成果につながるシステムを構築します。設計・移行から安全な日常運用まで、ひとつの認定チームが構想から本番環境まで一貫して担います。'],
-  ['Founded in 2021, we work from Tokyo, Shanghai, Hong Kong, Singapore and Dubai—bringing local context to one consistent global delivery standard.', 'Sieger 成立于 2021 年，团队分布于东京、上海、香港、新加坡和迪拜，以本地市场理解践行统一的全球交付标准。', '2021年の設立以来、東京、上海、香港、シンガポール、ドバイを拠点に、地域への理解と一貫したグローバル基準を両立したデリバリーを行っています。'],
-  ['Meet Sieger', '了解 Sieger', 'Siegerについて'],
+  ['Rege integrates leading cloud platforms, AI models and data technologies into systems built for measurable business outcomes. From architecture and migration to secure daily operations, one certified team owns the path from idea to production.', 'Rege 将领先的云平台、AI 模型与数据技术整合为可衡量业务成果的系统。从架构与迁移到安全的日常运营，由同一支认证团队负责从构想到生产的完整路径。', 'Regeは主要クラウド、AIモデル、データ技術を統合し、測定可能な事業成果につながるシステムを構築します。設計・移行から安全な日常運用まで、ひとつの認定チームが構想から本番環境まで一貫して担います。'],
+  ['Founded in 2021, we work from Tokyo, Shanghai, Hong Kong, Singapore and Dubai—bringing local context to one consistent global delivery standard.', 'Rege 成立于 2021 年，团队分布于东京、上海、香港、新加坡和迪拜，以本地市场理解践行统一的全球交付标准。', '2021年の設立以来、東京、上海、香港、シンガポール、ドバイを拠点に、地域への理解と一貫したグローバル基準を両立したデリバリーを行っています。'],
+  ['Meet Rege', '了解 Rege', 'Regeについて'],
   ['The right technology, composed as one.', '合适的技术，协同成一个整体。', '最適な技術を、ひとつの力へ。'],
   ['Multi-cloud infrastructure and leading AI models, selected for fit and operated with discipline.', '按实际需求选择多云基础设施和领先 AI 模型，并以严谨标准持续运营。', '要件に合うマルチクラウドと先進AIモデルを選定し、確かな規律で運用します。'],
   ['Explore the full ecosystem', '探索完整产品生态', 'エコシステムを見る'],
@@ -111,7 +111,7 @@ const entries = [
   ['Cost Intelligence', '成本智能', 'コストインテリジェンス'],
   ['Commercial guidance and FinOps built into daily operation.', '将商业建议与 FinOps 融入日常运营。', '日々の運用に、商務支援とFinOpsを組み込みます。'],
   ['Talk to a specialist', '咨询专家', '専門家に相談'],
-  ['Why Sieger for', '为什么选择 Sieger：', 'Siegerが選ばれる理由：'],
+  ['Why Rege for', '为什么选择 Rege：', 'Regeが選ばれる理由：'],
   ['WHERE IT CREATES VALUE', '价值落地场景', '価値を生む領域'],
   ['Built around work', '围绕真正重要的', '本当に重要な仕事を'],
   ['that matters.', '业务而构建。', '中心に。'],
@@ -161,17 +161,17 @@ const entries = [
   ['Security Partners', '安全合作伙伴', 'セキュリティパートナー'],
   ['Global Infrastructure', '全球基础设施', 'グローバル基盤'],
 
-  ['ABOUT SIEGER', '关于 SIEGER', 'SIEGERについて'],
+  ['ABOUT REGE', '关于 REGE', 'REGEについて'],
   ['Ambitious about', '我们执着于', '明快さを、'],
   ['making things', '让一切更', '妥協なく'],
   ['clear.', '清晰。', '追求する。'],
-  ['Sieger was founded in 2021 on a simple conviction: cloud technology should simplify business, not complicate it.', 'Sieger 创立于 2021 年，源于一个简单信念：云技术应该让商业更简单，而不是更复杂。', 'Siegerは2021年、「クラウドはビジネスを複雑にするのではなく、シンプルにするべき」という信念から生まれました。'],
+  ['Rege was founded in 2021 on a simple conviction: cloud technology should simplify business, not complicate it.', 'Rege 创立于 2021 年，源于一个简单信念：云技术应该让商业更简单，而不是更复杂。', 'Regeは2021年、「クラウドはビジネスを複雑にするのではなく、シンプルにするべき」という信念から生まれました。'],
   ['OUR STORY', '我们的故事', '私たちの歩み'],
   ['Regional understanding.', '理解本地，', '地域を理解し、'],
   ['A global standard.', '坚持全球标准。', '世界基準で応える。'],
   ['Confidence is built, not claimed.', '信任来自行动，而不是口号。', '信頼は、言葉ではなく実績から。'],
 
-  ['SIEGER JOURNAL', 'SIEGER 洞察', 'SIEGERジャーナル'],
+  ['REGE JOURNAL', 'REGE 洞察', 'REGEジャーナル'],
   ['Ideas for the', '面向下一代', '次の'],
   ['next architecture.', '架构的洞察。', 'アーキテクチャへ。'],
   ['Platform news, practical cloud guidance and field notes from across the markets we serve.', '汇集平台动态、实用云端指南，以及来自我们服务市场的一线观察。', 'プラットフォームの最新情報、実践的なクラウドガイド、各市場からの現場知見をお届けします。'],
@@ -180,16 +180,16 @@ const entries = [
   ['delivered quietly.', '安静地送达。', '静かに届ける。'],
   ['Work email', '工作邮箱', '勤務先メール'],
   ['Subscribe', '订阅', '購読する'],
-  ['I agree to receive Sieger news and updates.', '我同意接收 Sieger 的新闻与更新。', 'Siegerからのニュースと更新情報を受け取ることに同意します。'],
+  ['I agree to receive Rege news and updates.', '我同意接收 Rege 的新闻与更新。', 'Regeからのニュースと更新情報を受け取ることに同意します。'],
   ['Read the full article', '阅读完整文章', '記事を全文読む'],
   ['Back to all articles', '返回全部文章', '記事一覧へ戻る'],
   ['Original editorial', '原始文章', 'オリジナル記事'],
-  ['The complete published copy from Sieger’s journal.', '这里收录 Sieger 洞察中已经发布的完整原文。', 'Siegerジャーナルで公開した記事の全文です。'],
+  ['The complete published copy from Rege’s journal.', '这里收录 Rege 洞察中已经发布的完整原文。', 'Regeジャーナルで公開した記事の全文です。'],
   ['View original source', '查看原始来源', '元記事を見る'],
-  ['Sieger Editorial', 'Sieger 编辑部', 'Sieger編集部'],
+  ['Rege Editorial', 'Rege 编辑部', 'Rege編集部'],
   ['Continue reading.', '继续阅读。', '続けて読む。'],
 
-  ['CONTACT SIEGER', '联系 SIEGER', 'SIEGERへのお問い合わせ'],
+  ['CONTACT REGE', '联系 REGE', 'REGEへのお問い合わせ'],
   ['Let’s make your', '让我们一起让你的', '次の一歩を、'],
   ['next move', '下一步更加', 'もっと'],
   ['clear.', '清晰。', '明快に。'],
@@ -277,7 +277,7 @@ const entries = [
   ['Secure, always-on foundations for products built around people, communities and connected devices.', '为连接人、社区与设备的产品构建安全、始终在线的基础。', '人、コミュニティ、デバイスをつなぐ製品のための、安全で止まらない基盤。'],
   ['Trusted cloud and data environments for decisions where speed, security and governance all matter.', '为同时重视速度、安全与治理的决策场景提供可信云与数据环境。', '速度・安全・統制が求められる意思決定のための、信頼できるクラウドとデータ環境。'],
   ['Fast-growing products face volatile traffic, cross-region latency, expensive data transfer and little room for downtime.', '高速增长的产品面临流量波动、跨区域延迟、高昂数据传输成本，以及几乎为零的停机容忍度。', '急成長する製品は、トラフィック変動、地域間遅延、転送コスト、停止許容度の低さに直面します。'],
-  ['Sieger helped short-video platforms optimize delivery across Google Cloud and AWS, cutting peak loading time by 70% and cross-region transmission cost by 40%.', 'Sieger 帮助短视频平台优化 Google Cloud 与 AWS 的内容分发，将峰值加载时间降低 70%，跨区域传输成本降低 40%。', '短編動画プラットフォームの配信を最適化し、ピーク時の読み込みを70%、地域間転送コストを40%削減しました。'],
+  ['Rege helped short-video platforms optimize delivery across Google Cloud and AWS, cutting peak loading time by 70% and cross-region transmission cost by 40%.', 'Rege 帮助短视频平台优化 Google Cloud 与 AWS 的内容分发，将峰值加载时间降低 70%，跨区域传输成本降低 40%。', '短編動画プラットフォームの配信を最適化し、ピーク時の読み込みを70%、地域間転送コストを40%削減しました。'],
   ['Global content delivery', '全球内容分发', 'グローバルコンテンツ配信'],
   ['Autoscaling architecture', '自动扩缩容架构', 'オートスケーリング設計'],
   ['Cost-aware data transfer', '成本感知型数据传输', 'コストを考慮したデータ転送'],
@@ -288,7 +288,7 @@ const entries = [
   ['analytical response target', '分析响应目标', '分析応答目標'],
 
   ['Turn Google’s technology into business momentum.', '将 Google 技术转化为业务动能。', 'Googleの技術を、事業を動かす力へ。'],
-  ['As a Google Cloud Premier Partner, Sieger provides one clear path from cloud migration to data, AI and ongoing operations.', '作为 Google Cloud 顶级合作伙伴，Sieger 为云迁移、数据、AI 与持续运营提供一条清晰路径。', 'Google Cloudプレミアパートナーとして、移行からデータ、AI、継続運用までを一貫して支援します。'],
+  ['As a Google Cloud Premier Partner, Rege provides one clear path from cloud migration to data, AI and ongoing operations.', '作为 Google Cloud 顶级合作伙伴，Rege 为云迁移、数据、AI 与持续运营提供一条清晰路径。', 'Google Cloudプレミアパートナーとして、移行からデータ、AI、継続運用までを一貫して支援します。'],
   ['Technical expertise', '技术专长', '技術力'],
   ['Modernize data warehouses, build resilient GKE platforms and deploy enterprise-grade machine learning and generative AI with Vertex AI.', '实现数据仓库现代化，构建高韧性 GKE 平台，并通过 Vertex AI 部署企业级机器学习与生成式 AI。', 'データウェアハウスを最新化し、堅牢なGKE基盤とVertex AIによる企業向けAIを構築します。'],
   ['Billing optimization', '账单优化', '請求最適化'],
@@ -319,7 +319,7 @@ const entries = [
   ['Avoid expensive wrong turns early and keep attention on scaling the business.', '尽早避免昂贵的错误路径，将注意力放在业务扩展上。', '高価な遠回りを早期に避け、事業成長に集中できる環境をつくります。'],
   ['Regional leader, global standard', '区域经验，全球标准', '地域のリーダー、世界基準'],
   ['Deep Asia-Pacific experience meets the quality expected of a world-class cloud partner.', '深厚的亚太经验，结合世界级云合作伙伴应有的质量标准。', 'アジア太平洋での深い経験と、世界水準の品質を両立します。'],
-  ['Across Hong Kong, Shanghai, Tokyo, Singapore and Dubai, Sieger pioneers IT service modernization for enterprises in finance, retail, IoT, gaming, internet and social platforms.', 'Sieger 在香港、上海、东京、新加坡和迪拜推动企业 IT 服务现代化，覆盖金融、零售、物联网、游戏、互联网与社交平台。', '香港、上海、東京、シンガポール、ドバイを拠点に、金融、小売、IoT、ゲーム、インターネット、ソーシャル領域のIT最新化を推進します。'],
+  ['Across Hong Kong, Shanghai, Tokyo, Singapore and Dubai, Rege pioneers IT service modernization for enterprises in finance, retail, IoT, gaming, internet and social platforms.', 'Rege 在香港、上海、东京、新加坡和迪拜推动企业 IT 服务现代化，覆盖金融、零售、物联网、游戏、互联网与社交平台。', '香港、上海、東京、シンガポール、ドバイを拠点に、金融、小売、IoT、ゲーム、インターネット、ソーシャル領域のIT最新化を推進します。'],
   ['We design and operate smart, cost-efficient environments across migration, architecture, DevOps, data and managed services—always with a clear, measurable outcome in view.', '我们设计并运营覆盖迁移、架构、DevOps、数据和托管服务的智能、高成本效益环境，始终聚焦清晰、可衡量的成果。', '移行、設計、DevOps、データ、運用を横断し、明確で測定可能な成果を見据えた環境を構築・運用します。'],
   ['To be the trusted global partner that helps businesses unlock the full value of the cloud.', '成为值得信赖的全球合作伙伴，帮助企业释放云的全部价值。', '企業がクラウドの価値を最大限に引き出すための、信頼されるグローバルパートナーになる。'],
   ['To combine technical excellence with close collaboration, so clients can overcome complexity and focus on building the future.', '以卓越技术和紧密协作帮助客户克服复杂性，专注建设未来。', '卓越した技術と密接な協働で複雑さを乗り越え、未来づくりに集中できるよう支援する。'],
@@ -344,7 +344,7 @@ const entries = [
   ['Feedback', '反馈', 'フィードバック'],
   ['Accessibility statement', '无障碍声明', 'アクセシビリティ声明'],
   ['Last updated: August 2026', '最后更新：2026 年 8 月', '最終更新：2026年8月'],
-  ['Sieger is committed to making this website usable by as many people as possible, including people who use assistive technologies.', 'Sieger 致力于让尽可能多的人都能使用本网站，包括使用辅助技术的人士。', 'Siegerは、支援技術を利用する方を含め、できるだけ多くの方が本サイトを利用できるよう努めます。'],
+  ['Rege is committed to making this website usable by as many people as possible, including people who use assistive technologies.', 'Rege 致力于让尽可能多的人都能使用本网站，包括使用辅助技术的人士。', 'Regeは、支援技術を利用する方を含め、できるだけ多くの方が本サイトを利用できるよう努めます。'],
   ['The site is designed with semantic structure, keyboard navigation, visible focus states, text alternatives, responsive layouts and consideration for reduced motion.', '本网站采用语义化结构、键盘导航、清晰焦点状态、文本替代、响应式布局，并兼顾减少动态效果的需求。', '意味のある構造、キーボード操作、明確なフォーカス、代替テキスト、レスポンシブ設計、動きの軽減に配慮しています。'],
   ['Accessibility is an ongoing practice. We review new content and interface changes and work to address barriers as they are identified.', '无障碍是一项持续工作。我们会审查新内容与界面变化，并不断解决发现的问题。', 'アクセシビリティは継続的な取り組みです。新しい内容や変更を確認し、障壁の解消に努めます。'],
   ['If you encounter an accessibility issue or need information in another format, email sales@sieger-global.com and tell us the page and assistance you need.', '如遇到无障碍问题或需要其他格式的信息，请邮件联系 sales@sieger-global.com，并说明相关页面与所需帮助。', '問題や別形式の情報が必要な場合は、sales@sieger-global.comまで対象ページと必要な支援をご連絡ください。'],
@@ -365,7 +365,7 @@ const entries = [
   ['Secure modernization', '安全现代化', '安全な最新化'],
 
   ['A cloud strategy shaped around your business.', '围绕你的业务量身打造云战略。', 'ビジネスに合わせたクラウド戦略。'],
-  ['From edge delivery to specialized infrastructure, Sieger selects and combines platforms according to workload, geography and commercial priorities.', '从边缘分发到专用基础设施，Sieger 根据工作负载、地域与商业优先级选择并组合平台。', 'エッジ配信から専用基盤まで、ワークロード、地域、事業優先度に合わせてプラットフォームを選定・統合します。'],
+  ['From edge delivery to specialized infrastructure, Rege selects and combines platforms according to workload, geography and commercial priorities.', '从边缘分发到专用基础设施，Rege 根据工作负载、地域与商业优先级选择并组合平台。', 'エッジ配信から専用基盤まで、ワークロード、地域、事業優先度に合わせてプラットフォームを選定・統合します。'],
   ['Global acceleration', '全球加速', 'グローバル高速化'],
   ['Infrastructure options', '基础设施选择', 'インフラの選択肢'],
   ['Vendor freedom', '厂商选择自由', 'ベンダー選択の自由'],
@@ -489,7 +489,7 @@ const entries = [
   ['Switch language', '切换语言', '言語を切り替える'],
   ['Primary navigation', '主导航', 'メインナビゲーション'],
   ['Mobile navigation', '移动端导航', 'モバイルナビゲーション'],
-  ['Sieger home', 'Sieger 首页', 'Siegerホーム'],
+  ['Rege home', 'Rege 首页', 'Regeホーム'],
   ['Cloud credentials', '云平台资质', 'クラウド認定'],
   ['Cloud infrastructure built for scale, reliability, and AI workloads. We design and operate secure infrastructure on GCP, AWS, and Azure for critical systems and modern AI workloads—from GPU and TPU compute to vector search, low-latency networking, and managed agent runtimes. Proven architecture, cost optimization, and 24/7 operations keep your business and your agents running.', '面向规模、可靠性与 AI 工作负载的云基础设施。我们在 GCP、AWS 和 Azure 上设计并运营安全基础设施，既支撑关键系统，也支撑 GPU 与 TPU 计算、向量检索、低延迟网络和托管式 Agent 运行时等现代 AI 工作负载。成熟架构、成本优化与 7×24 小时运营，保障业务与 Agent 稳定运行。', 'スケール、信頼性、AIワークロードに対応するクラウド基盤。GCP、AWS、Azure上で、基幹システムからGPU・TPUコンピューティング、ベクトル検索、低遅延ネットワーク、マネージドAgentランタイムまで、安全な基盤を設計・運用します。実績ある設計、コスト最適化、24時間365日の運用で、ビジネスとAgentを支えます。'],
   ['Premier Partner expertise across GCE, GKE, BigQuery, and AI-ready infrastructure for Gemini Enterprise Agent Platform workloads.', '凭借 Premier Partner 专业能力，覆盖 GCE、GKE、BigQuery，以及面向 Gemini Enterprise Agent Platform 工作负载的 AI 就绪基础设施。', 'Premier Partnerとして、GCE、GKE、BigQueryからGemini Enterprise Agent Platform向けAI対応基盤まで支援します。'],
@@ -499,7 +499,7 @@ const entries = [
   ['INFRASTRUCTURE FOR AGENTS', 'AGENT 基础设施', 'AGENTのための基盤'],
   ['Running AI agents', '正在生产环境运行 AI Agent？', 'AI Agentを本番環境で'],
   ['in production?', '', '運用していますか？'],
-  ['Agent runtimes, sandboxes, memory, and observability are infrastructure problems. See how our AI & agent practice connects them across clouds.', 'Agent 运行时、沙箱、记忆与可观测性，本质上都是基础设施问题。了解我们的 AI 与 Agent 实践如何跨云连接这些能力。', 'Agentランタイム、サンドボックス、メモリ、可観測性は、すべて基盤の課題です。SiegerのAI・Agentプラクティスがクラウド横断でどう統合するかをご覧ください。'],
+  ['Agent runtimes, sandboxes, memory, and observability are infrastructure problems. See how our AI & agent practice connects them across clouds.', 'Agent 运行时、沙箱、记忆与可观测性，本质上都是基础设施问题。了解我们的 AI 与 Agent 实践如何跨云连接这些能力。', 'Agentランタイム、サンドボックス、メモリ、可観測性は、すべて基盤の課題です。RegeのAI・Agentプラクティスがクラウド横断でどう統合するかをご覧ください。'],
   ['Explore AI & agents', '探索 AI 与 Agent', 'AI・Agentを見る'],
   ['AI & agent ecosystem', 'AI 与 Agent 生态', 'AI・Agentエコシステム'],
   ['Enterprise agents and leading models across Google Cloud, AWS, and Azure—with early access to current Gemini, Claude, GPT, MiniMax, and specialist model releases as they become available.', '整合 Google Cloud、AWS 与 Azure 上的企业级 Agent 和领先模型，并在新版本可用时第一时间提供 Gemini、Claude、GPT、MiniMax 与专业模型资源。', 'Google Cloud、AWS、Azure上の企業向けAgentと先進モデルを統合し、Gemini、Claude、GPT、MiniMax、専門モデルの新しいリリースへ迅速にアクセスできるよう支援します。'],
@@ -586,9 +586,9 @@ const entries = [
   ['Serious technology.', '严谨技术。', '技術に真摯に。'],
   ['Shared progress.', '共同成长。', 'ともに前進する。'],
   ['Join Us', '加入我们', '採用情報'],
-  ['A Google Cloud Premier Partner, AWS Managed Service Provider, and Microsoft Solutions Partner. Sieger helps companies build, optimize, and scale securely across the cloud.', '作为 Google Cloud Premier Partner、AWS Managed Service Provider 和 Microsoft Solutions Partner，Sieger 帮助企业在云端安全地构建、优化与扩展。', 'Google Cloud Premier Partner、AWS Managed Service Provider、Microsoft Solutions Partnerとして、Siegerは企業のクラウド環境を安全に構築、最適化、拡張します。'],
+  ['A Google Cloud Premier Partner, AWS Managed Service Provider, and Microsoft Solutions Partner. Rege helps companies build, optimize, and scale securely across the cloud.', '作为 Google Cloud Premier Partner、AWS Managed Service Provider 和 Microsoft Solutions Partner，Rege 帮助企业在云端安全地构建、优化与扩展。', 'Google Cloud Premier Partner、AWS Managed Service Provider、Microsoft Solutions Partnerとして、Regeは企業のクラウド環境を安全に構築、最適化、拡張します。'],
   ['From Cloud Infrastructure to Enterprise AI Agents — Built, Deployed, and Governed on GCP, AWS, and Azure.', '从云基础设施到企业级 AI Agent——在 GCP、AWS 与 Azure 上完成构建、部署与治理。', 'クラウド基盤からエンタープライズAI Agentへ—GCP、AWS、Azure上で構築・導入・ガバナンス。'],
-  ['A Google Cloud Premier Partner, AWS Managed Service Provider, and Microsoft Solutions Partner, Sieger helps companies build, scale, and govern cloud workloads and production AI agents across all three major clouds.', '作为 Google Cloud Premier Partner、AWS Managed Service Provider 和 Microsoft Solutions Partner，Sieger 帮助企业在三大云上构建、扩展和治理云工作负载与生产级 AI Agent。', 'Google Cloud Premier Partner、AWS Managed Service Provider、Microsoft Solutions Partnerとして、Siegerは3大クラウドにおけるクラウドワークロードと本番AI Agentの構築、拡張、ガバナンスを支援します。'],
+  ['A Google Cloud Premier Partner, AWS Managed Service Provider, and Microsoft Solutions Partner, Rege helps companies build, scale, and govern cloud workloads and production AI agents across all three major clouds.', '作为 Google Cloud Premier Partner、AWS Managed Service Provider 和 Microsoft Solutions Partner，Rege 帮助企业在三大云上构建、扩展和治理云工作负载与生产级 AI Agent。', 'Google Cloud Premier Partner、AWS Managed Service Provider、Microsoft Solutions Partnerとして、Regeは3大クラウドにおけるクラウドワークロードと本番AI Agentの構築、拡張、ガバナンスを支援します。'],
   ['Build — Agent Building', 'Build — Agent 构建', 'Build — Agent構築'],
   ['Conversational customer service agents, code-first multi-agent systems, and RAG knowledge grounding with ADK, Microsoft Agent Framework, LangGraph, RAG Engine, Bedrock Knowledge Bases, and Foundry IQ.', '对话式客服 Agent、代码优先的多 Agent 系统，以及基于 ADK、Microsoft Agent Framework、LangGraph、RAG Engine、Bedrock Knowledge Bases 与 Foundry IQ 的 RAG 知识接地。', '対話型カスタマーサービスAgent、コードファーストのマルチAgentシステム、ADK、Microsoft Agent Framework、LangGraph、RAG Engine、Bedrock Knowledge Bases、Foundry IQを活用したRAG知識グラウンディング。'],
   ['Run — Hosted Execution', 'Run — 托管运行', 'Run — マネージド実行'],
@@ -611,7 +611,7 @@ const entries = [
   ['What remains familiar', '哪些能力保持不变', '変わらず利用できるもの'],
   ['The capabilities associated with Vertex AI do not disappear. Model Garden, notebooks, training, prediction, evaluation, pipelines, registry, feature management, and optimized AI infrastructure remain part of the foundation. Gemini models are central, but enterprise teams retain access to third-party and open models when workload quality, regional requirements, latency, or economics call for a different choice. The rebrand is therefore a broader front door, not a narrower model strategy.', '与 Vertex AI 相关的能力并未消失。Model Garden、Notebook、训练、预测、评估、Pipeline、Registry、特征管理与优化的 AI 基础设施仍是平台底座。Gemini 模型居于核心，但当工作负载质量、区域要求、延迟或经济性需要其他选择时，企业团队仍可使用第三方与开放模型。因此，这次更名意味着更宽广的统一入口，而不是更狭窄的模型策略。', 'Vertex AIに関連する機能がなくなるわけではありません。Model Garden、ノートブック、学習、予測、評価、パイプライン、レジストリ、特徴管理、最適化されたAIインフラは引き続き基盤を構成します。Geminiモデルが中心ですが、品質、地域要件、遅延、経済性に応じてサードパーティやオープンモデルも選べます。名称変更はモデル戦略を狭めるものではなく、より広い入口を提供するものです。'],
   ['What enterprise teams should do now', '企业团队现在应该做什么', '企業チームが今行うべきこと'],
-  ['Treat the change as an architecture checkpoint. Inventory existing Vertex AI workloads, distinguish model endpoints from agent workflows, and map dependencies across data, identity, networking, observability, and deployment pipelines. Then define production controls before expanding: approved tools, least-privilege identities, grounded data sources, evaluation thresholds, human handoff, audit records, and cost limits. Sieger’s recommendation is to migrate by capability and risk, not by name—preserving stable workloads while using the Agent Platform where its integrated lifecycle reduces operational friction.', '应把这次变化视为一次架构检查点。盘点现有 Vertex AI 工作负载，区分模型端点与 Agent 工作流，并梳理数据、身份、网络、可观测性和部署流水线之间的依赖。扩展前先定义生产控制：获批工具、最小权限身份、可信数据源、评估阈值、人工转接、审计记录与成本上限。Sieger 建议按能力和风险迁移，而不是按名称迁移——保留稳定工作负载，并在集成生命周期能够降低运营摩擦的地方采用 Agent Platform。', 'この変化をアーキテクチャの確認点として捉えてください。既存のVertex AIワークロードを棚卸しし、モデルエンドポイントとAgentワークフローを区別し、データ、ID、ネットワーク、可観測性、導入パイプラインの依存関係を整理します。拡張前に、承認済みツール、最小権限ID、信頼できるデータソース、評価基準、有人対応、監査記録、コスト上限を定義します。Siegerは名称ではなく機能とリスクに基づく移行を推奨します。安定したワークロードを維持しつつ、統合ライフサイクルが運用負荷を下げる領域でAgent Platformを活用します。'],
+  ['Treat the change as an architecture checkpoint. Inventory existing Vertex AI workloads, distinguish model endpoints from agent workflows, and map dependencies across data, identity, networking, observability, and deployment pipelines. Then define production controls before expanding: approved tools, least-privilege identities, grounded data sources, evaluation thresholds, human handoff, audit records, and cost limits. Rege’s recommendation is to migrate by capability and risk, not by name—preserving stable workloads while using the Agent Platform where its integrated lifecycle reduces operational friction.', '应把这次变化视为一次架构检查点。盘点现有 Vertex AI 工作负载，区分模型端点与 Agent 工作流，并梳理数据、身份、网络、可观测性和部署流水线之间的依赖。扩展前先定义生产控制：获批工具、最小权限身份、可信数据源、评估阈值、人工转接、审计记录与成本上限。Rege 建议按能力和风险迁移，而不是按名称迁移——保留稳定工作负载，并在集成生命周期能够降低运营摩擦的地方采用 Agent Platform。', 'この変化をアーキテクチャの確認点として捉えてください。既存のVertex AIワークロードを棚卸しし、モデルエンドポイントとAgentワークフローを区別し、データ、ID、ネットワーク、可観測性、導入パイプラインの依存関係を整理します。拡張前に、承認済みツール、最小権限ID、信頼できるデータソース、評価基準、有人対応、監査記録、コスト上限を定義します。Regeは名称ではなく機能とリスクに基づく移行を推奨します。安定したワークロードを維持しつつ、統合ライフサイクルが運用負荷を下げる領域でAgent Platformを活用します。'],
 
   ['Technical support', '技术支持', 'テクニカルサポート'],
   ['24/7 coverage', '全天候支持', '24時間365日対応'],
@@ -677,19 +677,19 @@ const entries = [
   ['Connected security, networking, and application delivery at the global edge.', '在全球边缘连接安全、网络与应用交付。', 'グローバルエッジでセキュリティ、ネットワーク、アプリケーション配信を統合します。'],
 
   ['Short-video delivery across cloud regions', '跨云区域的短视频分发', 'クラウドリージョンを横断する短編動画配信'],
-  ['A fast-growing video platform needed to absorb volatile peaks while reducing cross-region latency and transfer cost. Sieger redesigned delivery across Google Cloud and AWS around autoscaling, cost-aware routing, and real-time observability.', '一家高速增长的视频平台需要应对流量峰值，同时降低跨区域延迟与传输成本。Sieger 围绕自动扩缩容、成本感知路由与实时可观测性，重新设计了 Google Cloud 与 AWS 上的分发体系。', '急成長する動画プラットフォームのトラフィック変動、リージョン間遅延、転送コストに対し、SiegerはGoogle CloudとAWS上で自動スケール、コスト最適ルーティング、リアルタイム可観測性を組み合わせて配信を再設計しました。'],
+  ['A fast-growing video platform needed to absorb volatile peaks while reducing cross-region latency and transfer cost. Rege redesigned delivery across Google Cloud and AWS around autoscaling, cost-aware routing, and real-time observability.', '一家高速增长的视频平台需要应对流量峰值，同时降低跨区域延迟与传输成本。Rege 围绕自动扩缩容、成本感知路由与实时可观测性，重新设计了 Google Cloud 与 AWS 上的分发体系。', '急成長する動画プラットフォームのトラフィック変動、リージョン間遅延、転送コストに対し、RegeはGoogle CloudとAWS上で自動スケール、コスト最適ルーティング、リアルタイム可観測性を組み合わせて配信を再設計しました。'],
   ['faster peak loading', '峰值加载更快', 'ピーク時の読み込み高速化'],
   ['lower cross-region transfer cost', '跨区域传输成本降低', 'リージョン間転送コスト削減'],
   ['A game platform built for launch-day pressure', '为上线高峰打造的游戏平台', 'ローンチ日の負荷に耐えるゲーム基盤'],
-  ['High-concurrency releases were creating avoidable failure risk. Sieger combined high-performance Google Cloud resources, cross-region deployment, load balancing, and live operations data into a more resilient game backend.', '高并发上线给游戏平台带来了可避免的故障风险。Sieger 将高性能 Google Cloud 资源、跨区域部署、负载均衡与实时运营数据整合为更具韧性的游戏后端。', '高負荷ローンチ時の障害リスクに対し、Siegerは高性能Google Cloudリソース、リージョン間展開、負荷分散、ライブ運用データを統合し、より強靭なゲームバックエンドを構築しました。'],
+  ['High-concurrency releases were creating avoidable failure risk. Rege combined high-performance Google Cloud resources, cross-region deployment, load balancing, and live operations data into a more resilient game backend.', '高并发上线给游戏平台带来了可避免的故障风险。Rege 将高性能 Google Cloud 资源、跨区域部署、负载均衡与实时运营数据整合为更具韧性的游戏后端。', '高負荷ローンチ時の障害リスクに対し、Regeは高性能Google Cloudリソース、リージョン間展開、負荷分散、ライブ運用データを統合し、より強靭なゲームバックエンドを構築しました。'],
   ['fewer peak-hour failures', '高峰期故障更少', 'ピーク時障害削減'],
   ['cross-region deployment', '跨区域部署', 'リージョン間展開'],
   ['Secure infrastructure for millions of connected devices', '支撑数百万连接设备的安全基础设施', '数百万台の接続デバイスを支える安全な基盤'],
-  ['An IoT platform needed always-on services, streaming data pipelines, and stronger identity controls at device scale. Sieger created a secure foundation that could grow without weakening reliability or data protection.', '一家 IoT 平台需要全天候服务、流式数据管道与设备规模的身份控制。Sieger 构建了可持续扩展、同时不牺牲可靠性与数据保护的安全基础。', 'IoTプラットフォームに必要な常時稼働、ストリーミングデータ、デバイス規模のID管理に対し、Siegerは信頼性とデータ保護を維持しながら拡張できる安全な基盤を構築しました。'],
+  ['An IoT platform needed always-on services, streaming data pipelines, and stronger identity controls at device scale. Rege created a secure foundation that could grow without weakening reliability or data protection.', '一家 IoT 平台需要全天候服务、流式数据管道与设备规模的身份控制。Rege 构建了可持续扩展、同时不牺牲可靠性与数据保护的安全基础。', 'IoTプラットフォームに必要な常時稼働、ストリーミングデータ、デバイス規模のID管理に対し、Regeは信頼性とデータ保護を維持しながら拡張できる安全な基盤を構築しました。'],
   ['Always on', '全天候在线', '常時稼働'],
   ['device-scale reliability', '设备规模可靠性', 'デバイス規模の信頼性'],
   ['Real-time insight for a governed fintech environment', '面向治理型金融科技环境的实时洞察', '統制されたFintech環境のリアルタイム分析'],
-  ['Fragmented data was slowing customer analysis and decision-making. Sieger used BigQuery and Looker patterns to unify profiles, accelerate visual analytics, and keep governance embedded in the data platform.', '分散数据拖慢了客户分析与决策。Sieger 通过 BigQuery 与 Looker 方案统一用户画像、加速可视化分析，并将治理能力嵌入数据平台。', '分散データによる顧客分析と意思決定の遅れに対し、SiegerはBigQueryとLookerでプロファイルを統合し、可視化分析を高速化し、ガバナンスをデータ基盤に組み込みました。'],
+  ['Fragmented data was slowing customer analysis and decision-making. Rege used BigQuery and Looker patterns to unify profiles, accelerate visual analytics, and keep governance embedded in the data platform.', '分散数据拖慢了客户分析与决策。Rege 通过 BigQuery 与 Looker 方案统一用户画像、加速可视化分析，并将治理能力嵌入数据平台。', '分散データによる顧客分析と意思決定の遅れに対し、RegeはBigQueryとLookerでプロファイルを統合し、可視化分析を高速化し、ガバナンスをデータ基盤に組み込みました。'],
   ['Unified', '统一', '統合'],
   ['customer data view', '客户数据视图', '顧客データビュー'],
 ]
@@ -758,8 +758,8 @@ const brandNames = [
   'OpenAI: GPT-5.4 / mini / nano',
   'Pub/Sub',
   'Roglobal',
-  'Sieger',
-  'SIEGER',
+  'Rege',
+  'REGE',
   'Shared VPC',
   'Tencent Cloud',
   'Tencent Cloud AI',
@@ -814,7 +814,7 @@ const nativeEntries = [
   ['クラウド基盤', '云基础设施', '雲基礎設施', 'Cloud infrastructure', 'البنية التحتية السحابية'],
   ['AI モデル', 'AI 模型', 'AI 模型', 'AI models', 'نماذج الذكاء الاصطناعي'],
   ['その他', '其他服务', '其他服務', 'Other services', 'خدمات أخرى'],
-  ['選ばれる理由', '选择我们的理由', '選擇我們的理由', 'Why Sieger', 'لماذا Sieger'],
+  ['選ばれる理由', '选择我们的理由', '選擇我們的理由', 'Why Rege', 'لماذا Rege'],
   ['業界別ソリューション', '行业解决方案', '行業解決方案', 'Industry solutions', 'حلول القطاعات'],
   ['導入事例', '客户案例', '客戶案例', 'Customer stories', 'قصص العملاء'],
   ['成果', '成果', '成果', 'Outcomes', 'النتائج'],
@@ -860,12 +860,12 @@ export function translateNow(source, language = activeLanguage) {
   if (!key) return source
   const nativeTranslation = nativeDictionaries[language]?.[key]
   let translated = language === 'en' ? (nativeTranslation ?? key) : (nativeTranslation ?? dictionaries[language]?.[key])
-  const whyMatch = key.match(/^Why Sieger for (.+)\?$/)
+  const whyMatch = key.match(/^Why Rege for (.+)\?$/)
   if (translated === undefined && whyMatch) {
-    if (language === 'zh') translated = `为什么选择 Sieger 的 ${whyMatch[1]} 服务？`
-    if (language === 'zh-Hant') translated = `為什麼選擇 Sieger 的 ${whyMatch[1]} 服務？`
-    if (language === 'ja') translated = `${whyMatch[1]}でSiegerが選ばれる理由`
-    if (language === 'ar') translated = `لماذا Sieger لـ ${whyMatch[1]}؟`
+    if (language === 'zh') translated = `为什么选择 Rege 的 ${whyMatch[1]} 服务？`
+    if (language === 'zh-Hant') translated = `為什麼選擇 Rege 的 ${whyMatch[1]} 服務？`
+    if (language === 'ja') translated = `${whyMatch[1]}でRegeが選ばれる理由`
+    if (language === 'ar') translated = `لماذا Rege لـ ${whyMatch[1]}؟`
   }
 
   const hasTranslation = translated !== undefined
@@ -900,19 +900,19 @@ export function LanguageProvider({ children }) {
     document.documentElement.lang = activeOption?.lang || 'zh-CN'
     document.documentElement.dir = language === 'ar' ? 'rtl' : 'ltr'
     const titles = {
-      zh: 'Sieger — 让云端更清晰',
-      'zh-Hant': 'Sieger — 讓雲端更清晰',
-      en: 'Sieger — Cloud, built with clarity.',
-      ja: 'Sieger — クラウドを、もっと明快に',
-      ar: 'Sieger — حلول سحابية أكثر وضوحًا',
+      zh: 'Rege — 让云端更清晰',
+      'zh-Hant': 'Rege — 讓雲端更清晰',
+      en: 'Rege — Cloud, built with clarity.',
+      ja: 'Rege — クラウドを、もっと明快に',
+      ar: 'Rege — حلول سحابية أكثر وضوحًا',
     }
     document.title = titles[language]
     const descriptions = {
-      zh: 'Sieger — 为亚太及全球企业提供更清晰的云、AI 与数据解决方案。',
-      'zh-Hant': 'Sieger — 為亞太及全球企業提供更清晰的雲、AI 與數據解決方案。',
-      en: 'Sieger — smarter cloud, AI and data solutions for businesses across Asia and beyond.',
-      ja: 'Sieger — アジア太平洋から世界へ、クラウド、AI、データの明快なソリューションを。',
-      ar: 'Sieger — حلول سحابية وذكاء اصطناعي وبيانات أكثر وضوحًا للشركات في آسيا والعالم.',
+      zh: 'Rege — 为亚太及全球企业提供更清晰的云、AI 与数据解决方案。',
+      'zh-Hant': 'Rege — 為亞太及全球企業提供更清晰的雲、AI 與數據解決方案。',
+      en: 'Rege — smarter cloud, AI and data solutions for businesses across Asia and beyond.',
+      ja: 'Rege — アジア太平洋から世界へ、クラウド、AI、データの明快なソリューションを。',
+      ar: 'Rege — حلول سحابية وذكاء اصطناعي وبيانات أكثر وضوحًا للشركات في آسيا والعالم.',
     }
     document.querySelector('meta[name="description"]')?.setAttribute('content', descriptions[language])
   }, [language])

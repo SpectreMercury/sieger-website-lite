@@ -73,7 +73,7 @@ export async function testGeminiKey(apiKey) {
 export async function translateSiteItems(apiKey, targetLanguage, items) {
   const result = await generateJson(
     apiKey,
-    `You are the senior localization editor for Sieger, an enterprise cloud and AI company. The source copy is Simplified Chinese. Translate every item into ${targetLanguage.label}. Preserve meaning, brand names, product names, email addresses, numbers, punctuation intent, and line breaks. Keep the exact path for every item. Return JSON only in this shape: {"items":[{"path":"...","text":"..."}]}. Do not omit, merge, add, or reorder items. Use polished, concise B2B website language.`,
+    `You are the senior localization editor for Rege, an enterprise cloud and AI company. The source copy is Simplified Chinese. Translate every item into ${targetLanguage.label}. Preserve meaning, brand names, product names, email addresses, numbers, punctuation intent, and line breaks. Keep the exact path for every item. Return JSON only in this shape: {"items":[{"path":"...","text":"..."}]}. Do not omit, merge, add, or reorder items. Use polished, concise B2B website language.`,
     { items },
   )
   if (!Array.isArray(result?.items) || result.items.length !== items.length) {
@@ -147,7 +147,7 @@ export async function translateArticle(apiKey, targetLanguage, articleContent, o
     }
     const result = await generateJson(
       apiKey,
-      `You are the senior localization editor for Sieger, an enterprise cloud and AI company. Translate these Simplified Chinese article text fragments into ${targetLanguage.label}. Items are in reading order. Adjacent fragments may belong to one sentence with different formatting. Preserve meaning, brand names, product names, code, URLs, numbers and line breaks. Use fluent editorial language. Return a translations object mapping every supplied ID to its translated text, according to the schema. Never merge or split fragments. Do not return empty translations, document nodes or formatting.${repair ? ' These are isolated fragments whose translations were previously omitted. Translate EACH fragment independently, including conjunctions and short labels. Each value must be nonempty; do not move its meaning into another fragment.' : ''}`,
+      `You are the senior localization editor for Rege, an enterprise cloud and AI company. Translate these Simplified Chinese article text fragments into ${targetLanguage.label}. Items are in reading order. Adjacent fragments may belong to one sentence with different formatting. Preserve meaning, brand names, product names, code, URLs, numbers and line breaks. Use fluent editorial language. Return a translations object mapping every supplied ID to its translated text, according to the schema. Never merge or split fragments. Do not return empty translations, document nodes or formatting.${repair ? ' These are isolated fragments whose translations were previously omitted. Translate EACH fragment independently, including conjunctions and short labels. Each value must be nonempty; do not move its meaning into another fragment.' : ''}`,
       { title: articleContent.title, items: batchItems },
       2,
       { signal: options.signal, schema, validate(result) {

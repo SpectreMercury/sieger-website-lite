@@ -145,7 +145,7 @@ const preservedNames = new Set([
   'Akamai', 'Alibaba Cloud', 'Amazon Web Services', 'AMAZON WEB SERVICES', 'Anthropic Claude', 'AWS', 'Gemini',
   'GEMINI ENTERPRISE AGENT PLATFORM', 'Gemini Enterprise Platform', 'Google Cloud',
   'Google Workspace', 'LinkedIn', 'Microsoft', 'MICROSOFT', 'Microsoft Azure', 'miHoYo', 'OpenAI', 'Roglobal',
-  'SIEGER', 'Sieger', 'ULU Games', 'WuXi Biologics',
+  'REGE', 'Rege', 'ULU Games', 'WuXi Biologics',
 ])
 
 const snapshots = {}

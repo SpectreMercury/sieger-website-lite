@@ -335,7 +335,7 @@ function CmsLogin({ onSuccess }) {
     <main className="cms-login">
       <div className="cms-login-mark" aria-hidden="true">S</div>
       <section>
-        <div className="cms-login-label"><span /> SIEGER CONTENT STUDIO</div>
+        <div className="cms-login-label"><span /> REGE CONTENT STUDIO</div>
         <h1>让每一次发布，<br />都保持品牌的清晰。</h1>
         <p>登录后可配置官网重点文案、创建博客文章、保存草稿并正式发布。</p>
         <form onSubmit={submit}>
@@ -433,7 +433,7 @@ function ArticlePreviewModal({ article, device, onDeviceChange, onClose, onPubli
             <section className="cms-preview-hero">
               <div className="cms-preview-meta"><span>Journal</span><i>/</i><span>{article.type}</span></div>
               <h1>{article.title}</h1>
-              <div className="cms-preview-byline"><span>{article.date}</span><span>{article.readTime}</span><span>Sieger Editorial</span></div>
+              <div className="cms-preview-byline"><span>{article.date}</span><span>{article.readTime}</span><span>Rege Editorial</span></div>
             </section>
             <CoverImage cover={article.cover} className="cms-preview-cover" maxWidth={1600} sizes="760px" eager />
             <ArticleBody post={article} className="article-content cms-preview-body" />
@@ -747,7 +747,7 @@ export default function Admin() {
   return (
     <main className="cms-shell">
       <aside className="cms-sidebar">
-        <Link className="cms-brand" to="/"><span>S</span><div><strong>SIEGER</strong><small>CONTENT STUDIO</small></div></Link>
+        <Link className="cms-brand" to="/"><span>R</span><div><strong>REGE</strong><small>CONTENT STUDIO</small></div></Link>
         <nav>
           <button className={section === 'website' ? 'active' : ''} onClick={() => setSection('website')}><LayoutDashboard /> 官网文案</button>
           <button className={section === 'articles' ? 'active' : ''} onClick={() => setSection('articles')}><FileText /> 博客与文章</button>

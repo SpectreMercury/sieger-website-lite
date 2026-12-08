@@ -1,4 +1,4 @@
--- Sieger Content Studio database setup
+-- Rege Content Studio database setup
 -- Run this file once in Supabase > SQL Editor.
 
 create table if not exists public.site_content (

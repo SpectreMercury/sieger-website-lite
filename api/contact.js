@@ -73,7 +73,7 @@ export default async function handler(request, response) {
       try {
         await sendMail({
           to: process.env.CONTACT_TO_EMAIL || 'sales@sieger-global.com',
-          from: process.env.CONTACT_FROM_EMAIL || 'Sieger Website <noreply@sieger-global.com>',
+          from: process.env.CONTACT_FROM_EMAIL || 'Rege Website <noreply@sieger-global.com>',
           replyTo: enquiry.email,
           ...buildEnquiryEmail(enquiry, { submittedAt, page: request.headers.referer || 'https://www.sieger-global.com/contact' }),
         })

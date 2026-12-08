@@ -20,7 +20,7 @@ const preservedNames = new Set([
   'AWS', 'Azure', 'BytePlus ModelArk', 'Claude', 'Cloudflare', 'Gemini',
   'GEMINI ENTERPRISE AGENT PLATFORM', 'Gemini Enterprise Platform', 'Google Cloud',
   'Google Workspace', 'Kimi', 'Kling AI', 'LinkedIn', 'Microsoft', 'MICROSOFT', 'Microsoft Azure',
-  'MiniMax', 'miHoYo', 'MongoDB', 'OpenAI', 'Roglobal', 'Sieger', 'SIEGER', 'Tencent Cloud', 'Tencent Cloud AI',
+  'MiniMax', 'miHoYo', 'MongoDB', 'OpenAI', 'Roglobal', 'Rege', 'REGE', 'Tencent Cloud', 'Tencent Cloud AI',
   'ULU Games', 'Vidu', 'WuXi Biologics', 'Google Gemini: Gemini 3.1 Pro / Flash', 'Happy Horse AI',
   'OpenAI: GPT-5.4 / mini / nano', 'Language',
 ])

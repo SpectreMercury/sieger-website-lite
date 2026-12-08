@@ -20,13 +20,13 @@ if [[ ! -d node_modules ]]; then
   npm install
 fi
 
-if curl --silent --max-time 2 "$preview_url" | /usr/bin/grep -q 'Sieger'; then
-  printf '\nSieger 官网已经在运行，正在打开浏览器……\n\n'
+if curl --silent --max-time 2 "$preview_url" | /usr/bin/grep -q 'Rege'; then
+  printf '\nRege 官网已经在运行，正在打开浏览器……\n\n'
   open "$preview_url"
   exit 0
 fi
 
-printf '\n正在后台启动 Sieger 官网预览……\n'
+printf '\n正在后台启动 Rege 官网预览……\n'
 npm_path="$(command -v npm)"
 launch_command="cd ${(q)site_directory} && exec ${(q)npm_path} run dev -- --host 127.0.0.1 --port 5173 --strictPort >> ${(q)preview_log} 2>&1"
 
@@ -35,7 +35,7 @@ launchctl remove "$launch_label" >/dev/null 2>&1 || true
 launchctl submit -l "$launch_label" -- /bin/zsh -lc "$launch_command"
 
 for attempt in {1..40}; do
-  if curl --silent --max-time 1 "$preview_url" | /usr/bin/grep -q 'Sieger'; then
+  if curl --silent --max-time 1 "$preview_url" | /usr/bin/grep -q 'Rege'; then
     printf '启动成功：%s\n' "$preview_url"
     printf '网站会在后台保持运行；需要停止时请双击“停止网站.command”。\n\n'
     open "$preview_url"

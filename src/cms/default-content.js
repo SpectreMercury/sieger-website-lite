@@ -10,20 +10,20 @@ export const defaultSiteContent = {
       lineOne: 'Cloud, built',
       lineTwoPrefix: 'with',
       emphasis: 'clarity.',
-      description: 'A Google Cloud Premier Partner, AWS Managed Service Provider, and Microsoft Solutions Partner. Sieger helps companies build, optimize, and scale securely across the cloud.',
+      description: 'A Google Cloud Premier Partner, AWS Managed Service Provider, and Microsoft Solutions Partner. Rege helps companies build, optimize, and scale securely across the cloud.',
       cta: 'Discuss your next move',
     },
     intro: {
       kicker: 'ONE PARTNER, EVERY CLOUD',
       title: 'Complex technology.',
       subtitle: 'A remarkably clear path forward.',
-      paragraphOne: 'Sieger integrates leading cloud platforms, AI models and data technologies into systems built for measurable business outcomes. From architecture and migration to secure daily operations, one certified team owns the path from idea to production.',
+      paragraphOne: 'Rege integrates leading cloud platforms, AI models and data technologies into systems built for measurable business outcomes. From architecture and migration to secure daily operations, one certified team owns the path from idea to production.',
       paragraphTwo: 'Founded in 2021, we work from Tokyo, Shanghai, Hong Kong, Singapore and Dubai—bringing local context to one consistent global delivery standard.',
-      cta: 'Meet Sieger',
+      cta: 'Meet Rege',
     },
   },
   journal: {
-    kicker: 'SIEGER JOURNAL',
+    kicker: 'REGE JOURNAL',
     title: 'Ideas for the',
     emphasis: 'next architecture.',
     label: '最新情報',
@@ -127,7 +127,7 @@ export const defaultSiteContent = {
     items: bundledCaseStudies,
   },
   contact: {
-    kicker: 'CONTACT SIEGER',
+    kicker: 'CONTACT REGE',
     title: 'Let’s make your',
     titleSecond: 'next move',
     emphasis: 'clear.',
@@ -144,7 +144,7 @@ export const defaultSiteContent = {
   },
   footer: {
     tagline: 'Cloud technology,\nmade remarkably clear.',
-    copyright: '© 2026 Sieger PTE. LTD.',
+    copyright: '© 2026 Rege PTE. LTD.',
     locations: 'Hong Kong · Shanghai · Tokyo · Singapore · Dubai',
   },
 }

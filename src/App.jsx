@@ -46,7 +46,7 @@ import {
 import heroImage from './assets/home/hero-glass.jpg'
 import awsManagedServiceBadge from './assets/home/aws-managed-service.png'
 import googleCloudSymbol from './assets/home/google-cloud-symbol-2026.svg'
-import siegerWordmark from './assets/home/sieger-wordmark.png'
+import regeWordmark from './assets/home/rege-wordmark.png'
 import microsoftSolutionsBadge from './assets/home/microsoft-solutions-lockup.png'
 import { CoverImage } from './media'
 
@@ -109,8 +109,8 @@ function RevealObserver() {
 
 function Brand({ inverse = false }) {
   return (
-    <Link className={`brand ${inverse ? 'brand--inverse' : ''}`} to="/" aria-label="Sieger home">
-      <img src={siegerWordmark} alt="" />
+    <Link className={`brand ${inverse ? 'brand--inverse' : ''}`} to="/" aria-label="Rege home">
+      <img src={regeWordmark} alt="" />
     </Link>
   )
 }
@@ -499,7 +499,7 @@ function Capabilities() {
   const data = tab === 'cloud' ? cloudPlatforms : aiModels
   return (
     <section className="capabilities section-dark">
-      <SectionTitle index="01" jp="プロダクト" title="From Cloud Infrastructure to Enterprise AI Agents — Built, Deployed, and Governed on GCP, AWS, and Azure." copy="A Google Cloud Premier Partner, AWS Managed Service Provider, and Microsoft Solutions Partner, Sieger helps companies build, scale, and govern cloud workloads and production AI agents across all three major clouds." light />
+      <SectionTitle index="01" jp="プロダクト" title="From Cloud Infrastructure to Enterprise AI Agents — Built, Deployed, and Governed on GCP, AWS, and Azure." copy="A Google Cloud Premier Partner, AWS Managed Service Provider, and Microsoft Solutions Partner, Rege helps companies build, scale, and govern cloud workloads and production AI agents across all three major clouds." light />
       <div className="agent-practice">
         <p className="agent-practice-lead" data-reveal>We build and operate enterprise AI agents on the platforms the three major clouds are betting on—Gemini Enterprise Agent Platform on Google Cloud, Amazon Bedrock AgentCore on AWS, and Foundry Agent Service on Azure—with access to leading models including Gemini, Claude, and GPT across clouds.</p>
         <div className="agent-practice-grid">
@@ -787,7 +787,7 @@ function TwentyAiShowcase() {
         <Kicker>202AI / ENTERPRISE AGENTS</Kicker>
         <span className="twentyai-badge">Gemini Enterprise supported</span>
         <h2>One workspace for people.<br />One control plane for agents.</h2>
-        <p>Sieger helps enterprises build, deploy, and manage AI agents for customer service, knowledge search, and workflow automation. With 202AI, teams bring agents into everyday work with centralized access control and governance.</p>
+        <p>Rege helps enterprises build, deploy, and manage AI agents for customer service, knowledge search, and workflow automation. With 202AI, teams bring agents into everyday work with centralized access control and governance.</p>
         <div className="twentyai-links">
           <a href="https://agent.202ai.xyz/" target="_blank" rel="noopener noreferrer">Explore 202AI Agent Console <ArrowUpRight /></a>
           <a href="https://202ai.xyz/" target="_blank" rel="noopener noreferrer">Visit the 202AI website <ArrowUpRight /></a>
@@ -836,7 +836,7 @@ function PlatformDetail({ item, type }) {
         {item.stats.map(([label, desc], index) => <div key={label}><span>0{index + 1}</span><strong>{label}</strong><p>{desc}</p></div>)}
       </section>
       <section className="detail-content">
-        <SectionTitle index="01" jp="選ばれる理由" title={`Why Sieger for ${item.eyebrow}?`} />
+        <SectionTitle index="01" jp="選ばれる理由" title={`Why Rege for ${item.eyebrow}?`} />
         <div className="detail-section-list">
           {item.sections.map(([title, copy], index) => <div key={title} data-reveal><span>0{index + 1}</span><h3>{title}</h3><p>{copy}</p></div>)}
         </div>
@@ -1261,11 +1261,11 @@ function Partners() {
 function About() {
   return (
     <main>
-      <PageHero kicker="ABOUT SIEGER" title={<>Ambitious about<br />making things <em>clear.</em></>} jp="私たちについて" copy="Sieger was founded in 2021 on a simple conviction: cloud technology should simplify business, not complicate it." dark />
+      <PageHero kicker="ABOUT REGE" title={<>Ambitious about<br />making things <em>clear.</em></>} jp="私たちについて" copy="Rege was founded in 2021 on a simple conviction: cloud technology should simplify business, not complicate it." dark />
       <section className="about-story">
         <div className="vertical-label">雲の先へ</div>
         <div data-reveal><Kicker>OUR STORY</Kicker><h2>Regional understanding.<br />A global standard.</h2></div>
-        <div data-reveal><p>Across Hong Kong, Shanghai, Tokyo, Singapore and Dubai, Sieger pioneers IT service modernization for enterprises in finance, retail, IoT, gaming, internet and social platforms.</p><p>We design and operate smart, cost-efficient environments across migration, architecture, DevOps, data and managed services—always with a clear, measurable outcome in view.</p></div>
+        <div data-reveal><p>Across Hong Kong, Shanghai, Tokyo, Singapore and Dubai, Rege pioneers IT service modernization for enterprises in finance, retail, IoT, gaming, internet and social platforms.</p><p>We design and operate smart, cost-efficient environments across migration, architecture, DevOps, data and managed services—always with a clear, measurable outcome in view.</p></div>
       </section>
       <section className="vision-mission">
         <div data-reveal><span>01 / VISION</span><h2>To be the trusted global partner that helps businesses unlock the full value of the cloud.</h2></div>
@@ -1295,7 +1295,7 @@ function Careers() {
       <section className="careers-intro">
         <div data-reveal><Kicker>01 / ABOUT US</Kicker><h2>Clear thinking.<br />Serious technology.<br />Shared progress.</h2></div>
         <div data-reveal>
-          <p>Sieger Tech is an official cloud partner of Google Cloud, AWS, and Microsoft Azure, collaborating closely with industry leaders like MongoDB, Alibaba Cloud, Tencent Cloud, and BytePlus. Deeply rooted in cloud services for years, our team provides enterprises with high-quality, cost-effective multi-cloud solutions. We have helped over a hundred companies achieve digital transformation, expand into overseas markets, and boost operational efficiency.</p>
+          <p>Rege Tech is an official cloud partner of Google Cloud, AWS, and Microsoft Azure, collaborating closely with industry leaders like MongoDB, Alibaba Cloud, Tencent Cloud, and BytePlus. Deeply rooted in cloud services for years, our team provides enterprises with high-quality, cost-effective multi-cloud solutions. We have helped over a hundred companies achieve digital transformation, expand into overseas markets, and boost operational efficiency.</p>
           <a className="career-about-link" href="https://www.sieger-global.com" target="_blank" rel="noreferrer">Learn more <ArrowUpRight /></a>
         </div>
       </section>
@@ -1365,13 +1365,13 @@ function BlogPost() {
       <section className="article-hero">
         <div className="article-hero-meta"><Link to="/blog">Journal</Link><span>/</span><span>{post.type}</span></div>
         <h1>{post.title}</h1>
-        <div className="article-byline"><span>{post.date}</span><span>{post.readTime}</span><span>Sieger Editorial</span></div>
+        <div className="article-byline"><span>{post.date}</span><span>{post.readTime}</span><span>Rege Editorial</span></div>
       </section>
       {post.cover?.url && <figure className="article-cover"><CoverImage cover={post.cover} maxWidth={2400} sizes="(max-width: 1320px) 100vw, 1320px" eager /></figure>}
       <section className="article-layout">
         <aside>
           <Link to="/blog"><ArrowRight /> Back to all articles</Link>
-          <div><span>Original editorial</span><p>The complete published copy from Sieger’s journal.</p></div>
+          <div><span>Original editorial</span><p>The complete published copy from Rege’s journal.</p></div>
           {post.sourceUrl && <a href={post.sourceUrl} target="_blank" rel="noreferrer">View original source <ArrowUpRight /></a>}
         </aside>
         <ArticleBody post={post} />
@@ -1397,7 +1397,7 @@ function Newsletter() {
     <section className="newsletter">
       <div><Kicker light>STAY CURRENT</Kicker><h2>Useful signals,<br />delivered quietly.</h2></div>
       {sent ? <p className="form-success"><Check />You’re on the list. Thank you.</p> : (
-        <form onSubmit={submit}><label htmlFor="newsletter-email">Work email</label><div><input id="newsletter-email" type="email" required placeholder="name@company.com" value={email} onChange={(event) => setEmail(event.target.value)} /><button>Subscribe <ArrowRight /></button></div><label className="check-label"><input type="checkbox" required /> I agree to receive Sieger news and updates.</label></form>
+        <form onSubmit={submit}><label htmlFor="newsletter-email">Work email</label><div><input id="newsletter-email" type="email" required placeholder="name@company.com" value={email} onChange={(event) => setEmail(event.target.value)} /><button>Subscribe <ArrowRight /></button></div><label className="check-label"><input type="checkbox" required /> I agree to receive Rege news and updates.</label></form>
       )}
     </section>
   )
@@ -1476,7 +1476,7 @@ const legalContent = {
     title: 'A digital experience for everyone.',
     updated: 'Accessibility statement',
     sections: [
-      ['Our commitment', 'Sieger is committed to making this website usable by as many people as possible, including people who use assistive technologies.'],
+      ['Our commitment', 'Rege is committed to making this website usable by as many people as possible, including people who use assistive technologies.'],
       ['What we support', 'The site is designed with semantic structure, keyboard navigation, visible focus states, text alternatives, responsive layouts and consideration for reduced motion.'],
       ['Ongoing improvement', 'Accessibility is an ongoing practice. We review new content and interface changes and work to address barriers as they are identified.'],
       ['Feedback', 'If you encounter an accessibility issue or need information in another format, email sales@sieger-global.com and tell us the page and assistance you need.'],
@@ -1513,7 +1513,7 @@ function Footer() {
         <div><span>Connect</span><a href="https://x.com/Siegercloud" target="_blank" rel="noreferrer">X / @Siegercloud</a><a href="https://www.linkedin.com/company/sieger-pte-ltd/?viewAsMember=true" target="_blank" rel="noreferrer">LinkedIn</a><Link to="/privacy">Privacy policy</Link><Link to="/accessibility">Accessibility</Link></div>
       </div>
       <div className="footer-bottom"><span>{footer.copyright}</span><span>{footer.locations}</span><button onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>Back to top <ArrowUpRight /></button></div>
-      <div className="footer-wordmark">SIEGER</div>
+      <div className="footer-wordmark">REGE</div>
     </footer>
   )
 }

@@ -325,10 +325,10 @@ export const industries = [
     metricLabel: 'faster peak video loading',
     intro: 'Elastic infrastructure and content delivery for digital products that cannot afford to slow down.',
     challenge: 'Fast-growing products face volatile traffic, cross-region latency, expensive data transfer and little room for downtime.',
-    outcome: 'Sieger helped short-video platforms optimize delivery across Google Cloud and AWS, cutting peak loading time by 70% and cross-region transmission cost by 40%.',
+    outcome: 'Rege helped short-video platforms optimize delivery across Google Cloud and AWS, cutting peak loading time by 70% and cross-region transmission cost by 40%.',
     features: ['Global content delivery', 'Autoscaling architecture', 'Cost-aware data transfer', 'Real-time observability'],
     caseTitle: 'Short-video delivery across cloud regions',
-    caseBrief: 'A fast-growing video platform needed to absorb volatile peaks while reducing cross-region latency and transfer cost. Sieger redesigned delivery across Google Cloud and AWS around autoscaling, cost-aware routing, and real-time observability.',
+    caseBrief: 'A fast-growing video platform needed to absorb volatile peaks while reducing cross-region latency and transfer cost. Rege redesigned delivery across Google Cloud and AWS around autoscaling, cost-aware routing, and real-time observability.',
     caseResults: [['70%', 'faster peak loading'], ['40%', 'lower cross-region transfer cost']],
   },
   {
@@ -343,7 +343,7 @@ export const industries = [
     outcome: 'Using high-performance GCP resources, advanced load balancing and cross-region deployment, we helped game developers reduce peak failure rates by 80%.',
     features: ['Global game backends', 'Cross-region deployment', 'DDoS protection', 'Live operations data'],
     caseTitle: 'A game platform built for launch-day pressure',
-    caseBrief: 'High-concurrency releases were creating avoidable failure risk. Sieger combined high-performance Google Cloud resources, cross-region deployment, load balancing, and live operations data into a more resilient game backend.',
+    caseBrief: 'High-concurrency releases were creating avoidable failure risk. Rege combined high-performance Google Cloud resources, cross-region deployment, load balancing, and live operations data into a more resilient game backend.',
     caseResults: [['80%', 'fewer peak-hour failures'], ['Global', 'cross-region deployment']],
   },
   {
@@ -358,7 +358,7 @@ export const industries = [
     outcome: 'A scalable and secure cloud foundation enabled an IoT platform to support millions of connected devices while protecting user data.',
     features: ['High-concurrency services', 'Streaming data pipelines', 'Identity & security', 'Device-scale reliability'],
     caseTitle: 'Secure infrastructure for millions of connected devices',
-    caseBrief: 'An IoT platform needed always-on services, streaming data pipelines, and stronger identity controls at device scale. Sieger created a secure foundation that could grow without weakening reliability or data protection.',
+    caseBrief: 'An IoT platform needed always-on services, streaming data pipelines, and stronger identity controls at device scale. Rege created a secure foundation that could grow without weakening reliability or data protection.',
     caseResults: [['M+', 'connected devices supported'], ['Always on', 'device-scale reliability']],
   },
   {
@@ -373,7 +373,7 @@ export const industries = [
     outcome: 'Fintech teams use our BigQuery and Looker expertise to build precise user profiles, real-time visual analytics and better customer engagement.',
     features: ['Secure data platforms', 'Real-time analytics', 'Compliance architecture', 'Business intelligence'],
     caseTitle: 'Real-time insight for a governed fintech environment',
-    caseBrief: 'Fragmented data was slowing customer analysis and decision-making. Sieger used BigQuery and Looker patterns to unify profiles, accelerate visual analytics, and keep governance embedded in the data platform.',
+    caseBrief: 'Fragmented data was slowing customer analysis and decision-making. Rege used BigQuery and Looker patterns to unify profiles, accelerate visual analytics, and keep governance embedded in the data platform.',
     caseResults: [['<1s', 'analytical response target'], ['Unified', 'customer data view']],
   },
 ]
