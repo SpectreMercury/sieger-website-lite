@@ -4,8 +4,9 @@ import { openDatabase } from '../server/cms-server.js'
 import { hashPassword } from '../server/cms-auth.js'
 
 if (!process.env.NEON_DATABASE_URL && !process.env.DATABASE_URL) {
-  if (process.env.VERCEL) throw new Error('Neon DATABASE_URL is required before deploying the CMS.')
-  console.log('CMS bootstrap skipped: local preview mode.')
+  console.log(process.env.VERCEL
+    ? 'CMS bootstrap skipped: no DATABASE_URL set, deploying the static site without the CMS database.'
+    : 'CMS bootstrap skipped: local preview mode.')
   process.exit(0)
 }
 
